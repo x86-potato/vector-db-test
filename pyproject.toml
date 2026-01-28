@@ -1,0 +1,5 @@
+[tool.myproject]
+
+LLM_API_URL = "http://localhost:8000"
+PATH_TO_LOCAL_EMBEDDING_MODEL = "E:\\AI Models\\all-MiniLM-L6-v2"
+VIDEO_IDS = ["LvW1HTSLPEk", "JjeZ-oaROQM", "qFHwc2JWfVg"]

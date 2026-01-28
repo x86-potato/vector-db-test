@@ -1,0 +1,4 @@
+database.db
+transcripts/
+.vscode/
+__pycache__/
